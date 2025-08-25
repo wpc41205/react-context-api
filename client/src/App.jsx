@@ -1,7 +1,8 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage.jsx";
 import ViewProductPage from "./pages/ViewProductPage.jsx";
 import { UserProvider } from "./context/UserContext.jsx";
-
+import "./App.css";
 function App() {
   const userData = {
     username: "John",
